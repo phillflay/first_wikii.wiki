@@ -20,3 +20,18 @@ numero | nome | codigo postal| Localidade
 - [ ] preparar a aula de git avançado 
 - [ ] preparar as perguntas para frequencia 
 - [x] lançar  o sumario da aula passada 
+
+
+## Alertas do Github
+
+> [ !note]
+> uma nota de texto 
+
+> [!important]
+> uma nota importante 
+
+> [!warning]
+> uma nota de aviso 
+
+[
+
