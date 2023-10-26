@@ -6,9 +6,12 @@ numero | nome | codigo postal| Localidade
 ------:|:-----|:------------:|-----------
 123    | lipe | 8000000000000| Amazonas
 3453   | ocana|236t2263322232|Colombia 
+2342   | nuno |72723427      | portugal
+
 
 * :brazil: 
 * :colombia: 
+* :portugal: 
 
 ## Lista de Tarefas 
 
