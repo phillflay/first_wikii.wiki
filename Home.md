@@ -76,4 +76,7 @@ o link para a [universidade do algarve][ualg], ou para o [Github][1], ou para [G
 [1]: https://github.com
 
 [Voltar ao inicio](#a-sintaxe-b%C3%A1sica--do-markdown)
-## Imagens 
+
+## Imagens
+
+![estudar onde é  bom viver](https://images.app.goo.gl/5v3PzeW1Zvd6SDZQ6)
