@@ -33,5 +33,5 @@ numero | nome | codigo postal| Localidade
 > [!warning]
 > uma nota de aviso 
 
-[Ligação à  página da sintaxe](Lar)
+[Ligação à  página da sintaxe](home)
 
