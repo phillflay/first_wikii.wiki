@@ -75,6 +75,5 @@ o link para a [universidade do algarve][ualg], ou para o [Github][1], ou para [G
 [Google]: https://Google.com
 [1]: https://github.com
 
-[Voltar ao inicio](#A-sintaxe-básica-do-Markdown)
-
+[Voltar ao inicio](#a-sintaxe-b%C3%A1sica--do-markdown)
 ## Imagens 
