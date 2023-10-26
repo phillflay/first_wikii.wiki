@@ -79,4 +79,4 @@ o link para a [universidade do algarve][ualg], ou para o [Github][1], ou para [G
 
 ## Imagens
 
-![estudar onde é  bom viver](https://images.app.goo.gl/5v3PzeW1Zvd6SDZQ6)
+![estudar onde é  bom viver](https://static.ndmais.com.br/2020/02/Capturar-9.jpg) 
