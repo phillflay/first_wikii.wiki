@@ -37,3 +37,44 @@ Pode- se " misturar" símbolos  diferentes na mesma lista, mas omais "comum2 é 
 3. eves
    1. assado
    2. amassado 
+
+## formatação 
+
+* _italico_, escrevendo o texto entre dois _
+* **negrito**, utilizando dois** no inicio e dois **  no fim 
+* ~~rasurado~~, é  obtido com dois ~~no inicio e dois~~ no fim
+* ``fonte e monoescapada``
+
+## citação de texto 
+
+> to be or not to be
+>
+> --William shakespeare 
+
+## código
+
+caso queira escrever um "bocado" de codigo na mesma linha `print( " hello world !") ˋdeve se usar três`
+
+ˋˋˋ
+if __name__ == ' __main__':
+  print( " hello wolrd")
+ˋˋˋ
+
+## Links
+
+
+* [Ualg](https://www.ualg.pt)
+* um link para o ficheiro [README](../blob/main/README.md) NO MESMO repositório 
+* Liks para outras paginas do mesmo wiki: **TODO**
+
+#### Links de referencias 
+
+o link para a [universidade do algarve][ualg], ou para o [Github][1], ou para [Google].
+
+[ualg]: https://www.ualg.pt 
+[Google]: https://Google.com
+[1]: https://github.com
+
+[Voltar ao inicio](#A-sintaxe-basica-do-Markdown)
+
+## Imagens 
